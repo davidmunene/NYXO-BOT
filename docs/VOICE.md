@@ -17,12 +17,12 @@ To use another voice, drop any `.onnx` + `.onnx.json` pair from
 under Settings → Voice → Neural voice. Speed is adjustable, and ■ in the chat
 stops speech instantly.
 
-## Hands-free: say “Kings”
+## Hands-free: say “NYXO”
 
 Default wake mode (Settings → Voice → Wake word). Two stages keep it cheap and accurate:
 1. Vosk listens with a tiny grammar for the name (~4 % of one CPU core).
 2. When it hears the name, the utterance is re-checked with the full recognizer and accepted only
-   if it *starts* with “Kings” / “Hey Kings” / “OK Kings”.
+   if it *starts* with “NYXO” / “Hey NYXO” / “OK NYXO”.
 The request is captured until you pause for about 0.9 s, then transcribed by **Whisper base.en**
 (offline, about 1.3 s on an i5-8365U). Number words are understood (“in twenty minutes”).
 
