@@ -1,8 +1,8 @@
-# Kings (NYXO engine)
+# NYXO-BOT (NYXO engine)
 
 **Your desktop. Your companion. Your AI.**
 
-**Kings** is an animated AI desktop companion (built on the NYXO engine — internal names like the `nyxo` command and folders stay the same) for Ubuntu (GNOME, Wayland). A small
+**NYXO** is an animated AI desktop companion (built on the NYXO engine — internal names like the `nyxo` command and folders stay the same) for Ubuntu (GNOME, Wayland). A small
 white robot with orange accents and glowing cyan eyes hovers over a holographic
 projector pad on your desktop. It walks around, blinks, glances about, naps
 when you're away, and talks to you in a natural British voice. It acts as a
