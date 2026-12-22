@@ -39,7 +39,7 @@ Uninstall: `scripts/uninstall.sh` (keeps your data) or `scripts/uninstall.sh --p
 | Drag NYXO | move it (it drops back to the bottom of the screen) |
 | 🎤 in chat / "Talk to NYXO" | push-to-talk |
 
-Just say **“Kings, …”** (or “Hey Kings, …”) to talk hands-free. Try: `status report`, `pause the music`, `what's playing`, `free up disk space`, `open firefox`, `find *.pdf in downloads`, `cpu usage`,
+Just say **“NYXO, …”** (or “Hey NYXO, …”) to talk hands-free. Try: `status report`, `pause the music`, `what's playing`, `free up disk space`, `open firefox`, `find *.pdf in downloads`, `cpu usage`,
 `what's using my disk space`, `git status in ~/code/app`, `commit "fix bug"`,
 `remind me to stretch in 20 minutes`, `add task review PR`,
 `remember that I prefer tabs`, `any notifications?`, `focus mode on`, `help`,
@@ -50,14 +50,14 @@ Command line: `nyxo`, `nyxo --chat`, `nyxo --listen`, `nyxo --settings`,
 
 ## Voice
 
-* Call **Kings** by name: “Kings, play music from YouTube”, or say “Hey Kings”, pause, then ask.
+* Call **NYXO** by name: “NYXO, play music from YouTube”, or say “Hey NYXO”, pause, then ask.
   Vosk spots the name cheaply; the sentence must *start* with the name (so “the king is…” or
   “kingdom” don't trigger). Whisper (base.en, offline) then writes down what you said.
 * Replies are spoken with a natural British voice (Piper) with lip-sync.
 
 ## Look
 
-The default avatar is the **Kings** portrait, built from your character sheet with
+The default avatar is the **NYXO** portrait, built from your character sheet with
 `scripts/build_avatar.py ~/Downloads/kings.jpeg`. It's stored privately in
 `~/.local/share/nyxo/avatars/kings/` because the artwork is ©YORUHARE: fine for your own
 desktop, but get the artist's permission before sharing it. Settings → Character switches back to
